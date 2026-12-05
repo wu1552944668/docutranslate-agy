@@ -1,0 +1,12 @@
+{
+  "name": "docutranslate-agy",
+  "displayName": "DocuTranslate-AGY",
+  "version": "0.1.0",
+  "description": "Local document translation studio for Antigravity: direct LLM translation with SQLite WAL resume, lossless multi-format export, and a bilingual side-pane proofreader.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open the DocuTranslate side-pane studio",
+    "Translate a local EPUB/DOCX/SRT/Markdown file into Chinese with resume support",
+    "Export my active translation project as a bilingual HTML and lossless target file"
+  ]
+}
